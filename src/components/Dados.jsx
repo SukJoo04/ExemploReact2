@@ -1,4 +1,4 @@
-const Dados = () => {
+const Dados = ({usuario, email}) => {
   return (
     <>
       <p>O nome do Usuário é:{usuario}</p>
